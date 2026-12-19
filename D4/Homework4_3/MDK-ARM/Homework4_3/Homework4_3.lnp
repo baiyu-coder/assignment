@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"homework4_3\startup_stm32f103xb.o"
+"homework4_3\bsp_can.o"
+"homework4_3\main.o"
+"homework4_3\stm32f1xx_it.o"
+"homework4_3\stm32f1xx_hal_msp.o"
+"homework4_3\stm32f1xx_hal_gpio_ex.o"
+"homework4_3\stm32f1xx_hal_can.o"
+"homework4_3\stm32f1xx_hal.o"
+"homework4_3\stm32f1xx_hal_rcc.o"
+"homework4_3\stm32f1xx_hal_rcc_ex.o"
+"homework4_3\stm32f1xx_hal_gpio.o"
+"homework4_3\stm32f1xx_hal_dma.o"
+"homework4_3\stm32f1xx_hal_cortex.o"
+"homework4_3\stm32f1xx_hal_pwr.o"
+"homework4_3\stm32f1xx_hal_flash.o"
+"homework4_3\stm32f1xx_hal_flash_ex.o"
+"homework4_3\stm32f1xx_hal_exti.o"
+"homework4_3\stm32f1xx_hal_tim.o"
+"homework4_3\stm32f1xx_hal_tim_ex.o"
+"homework4_3\system_stm32f1xx.o"
+--strict --scatter "Homework4_3\Homework4_3.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Homework4_3.map" -o Homework4_3\Homework4_3.axf
