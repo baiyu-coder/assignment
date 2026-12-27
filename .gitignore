@@ -1,0 +1,26 @@
+# Keil MDK 编译产物与临时文件
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.htm
+*.lnp
+*.map
+*.sct
+*.lst
+*.dep
+*.iex
+*.bak
+*.uvguix.*
+*.scvd
+JLinkLog.txt
+DebugConfig/
+Listings/
+Objects/
+RTE/
+MDK-ARM/DebugConfig/
+build/
+Debug/
+Release/
